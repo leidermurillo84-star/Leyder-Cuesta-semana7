@@ -1,0 +1,9 @@
+Durante el desarrollo de esta actividad de la Semana 7, he comprendido
+la importancia de estructurar correctamente un servidor utilizando Express.
+Aprender a implementar el middleware express.json() fue clave para poder
+procesar y entender la información que los clientes envían mediante JSON.
+Asimismo, la creación de rutas HTTP con los métodos GET y POST me permitió
+asimilar cómo se manejan las consultas y los registros en el backend.
+Aunque usar arreglos en memoria es ideal para realizar pruebas rápidas,
+soy consciente de que esta información es volátil y se borra al reiniciar.
+Este laboratorio me da una base sólida para conectar bases de datos reales.

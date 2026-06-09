@@ -1,0 +1,10 @@
+[
+  {
+    "titulo": "Alumbrado público dañado",
+    "descripcion": "La farola de la esquina de la calle principal no enciende por las noches, dejando la cuadra completamente a oscuras."
+  },
+  {
+    "titulo": "Acumulación de basura",
+    "descripcion": "Hay una gran cantidad de desechos acumulados en la esquina del parque que está obstruyendo el paso peatonal."
+  }
+]
